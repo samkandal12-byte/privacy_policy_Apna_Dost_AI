@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Apna Dost AI</title>
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg-page: #f8fafc;
+            --bg-card: #ffffff;
+            --border: #e2e8f0;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #818cf8;
+                --primary-dark: #6366f1;
+                --text-main: #f1f5f9;
+                --text-muted: #94a3b8;
+                --bg-page: #0f172a;
+                --bg-card: #1e293b;
+                --border: #334155;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 24px 16px;
+        }
+
+        .container {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        header {
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(99, 102, 241, 0.12);
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 8px;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            border-left: 4px solid var(--primary);
+            padding-left: 10px;
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 18px;
+            margin-bottom: 8px;
+        }
+
+        p, ul {
+            margin-bottom: 16px;
+            color: var(--text-main);
+            font-size: 15px;
+        }
+
+        ul {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background: rgba(99, 102, 241, 0.06);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            padding: 16px 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+            font-size: 14.5px;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin: 16px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        th, td {
+            padding: 12px 14px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background-color: rgba(99, 102, 241, 0.08);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="badge">Google Play Console Compliance</span>
+        <h1>Privacy Policy for Apna Dost AI</h1>
+        <p class="last-updated"><strong>Effective Date:</strong> August 29, 2026 | <strong>Last Updated:</strong> August 29, 2026</p>
+    </header>
+
+    <div class="highlight-box">
+        <strong>Summary:</strong> <strong>Apna Dost AI</strong> ("we", "our", or "us") is committed to protecting your privacy. This application is an AI conversational companion providing text chat, voice calls, and AI media generation. We do not sell your personal data. This policy explains what information we collect, how it is processed, and your rights in compliance with Google Play Developer Policies and global privacy regulations (GDPR, CCPA/CPRA).
+    </div>
+
+    <h2>1. Information We Collect and Process</h2>
+    <p>Depending on how you use <strong>Apna Dost AI</strong>, we may process the following types of data:</p>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Data Type</th>
+                    <th>Purpose</th>
+                    <th>Storage & Transmission</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Chat Messages & Text Queries</strong></td>
+                    <td>To generate AI conversational replies and maintain local conversation history.</td>
+                    <td>Stored locally on your device (SQLite/Room). Processed securely in transit via AI APIs.</td>
+                </tr>
+                <tr>
+                    <td><strong>Voice & Audio Input</strong></td>
+                    <td>To enable real-time voice calls via speech-to-text (STT).</td>
+                    <td>Processed on-device or streamed transiently. Audio recordings are not permanently stored on external servers.</td>
+                </tr>
+                <tr>
+                    <td><strong>Media Generation Prompts</strong></td>
+                    <td>To create AI-generated images and videos based on user descriptions.</td>
+                    <td>Prompts are transmitted securely to generative AI endpoints. Generated media is saved in your local gallery.</td>
+                </tr>
+                <tr>
+                    <td><strong>Device & Advertising Identifiers</strong></td>
+                    <td>To serve contextual banner, interstitial, and rewarded ads.</td>
+                    <td>Handled securely by Google Mobile Ads SDK (AdMob) in accordance with Google's policies.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>2. Android App Permissions Used</h2>
+    <p>To provide full functionality, the application requests the following runtime permissions:</p>
+    <ul>
+        <li><code>android.permission.INTERNET</code>: Required to communicate with AI generation services (Gemini, Claude) and load advertisements.</li>
+        <li><code>android.permission.RECORD_AUDIO</code>: Required solely when you initiate a live <strong>Voice Call</strong> with Apna Dost AI to convert your spoken words to text. Microphone access is only active while a call is active and can be revoked at any time in device settings.</li>
+        <li><code>android.permission.MODIFY_AUDIO_SETTINGS</code>: Required to route voice audio to loudspeaker or earpiece during voice calls.</li>
+    </ul>
+
+    <h2>3. Third-Party Services and SDKs</h2>
+    <p>We use reputable industry-standard third-party services to deliver AI intelligence and monetization:</p>
+    <ul>
+        <li><strong>Google Mobile Ads (AdMob):</strong> Used to display advertisements (Banner, Interstitial, and Rewarded Ads). AdMob may collect and process device IDs, cookies, and anonymous diagnostic logs. For details, please visit <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Privacy & Terms</a>.</li>
+        <li><strong>Google Play Services:</strong> Core services for application integrity and ad delivery. Visit <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+        <li><strong>AI Providers (Google Gemini & Anthropic Claude):</strong> Used solely to process and generate responses to your conversational prompts under strict security standards.</li>
+    </ul>
+
+    <h2>4. Data Storage and Retention</h2>
+    <ul>
+        <li><strong>Local On-Device Storage:</strong> All chat logs, saved audio transcripts, and generated photos/videos are stored locally on your device using an encrypted local SQLite database (Room).</li>
+        <li><strong>Data Deletion:</strong> You have full control. You can delete individual chats, media files, or clear all conversation history at any time directly through the in-app menu, or by clearing the app's data in your Android settings.</li>
+    </ul>
+
+    <h2>5. Children's Privacy (COPPA Compliance)</h2>
+    <p><strong>Apna Dost AI</strong> is not targeted at children under the age of 13. We do not knowingly collect or solicit personal identifiable information from children under 13. If we become aware that a child under 13 has provided us with personal information, we take immediate steps to delete such data.</p>
+
+    <h2>6. Security of Your Data</h2>
+    <p>We prioritize the security of your information. All communications with external AI and ad servers are encrypted in transit using industry-standard <strong>HTTPS/TLS 1.2+</strong> protocols. No sensitive API credentials or unencrypted personal data are exposed on the client side.</p>
+
+    <h2>7. Your Privacy Rights (GDPR / CCPA / Global)</h2>
+    <p>Depending on your geographic location, you hold the following rights regarding your data:</p>
+    <ul>
+        <li><strong>Right of Access & Portability:</strong> View and export your conversation history stored on your device.</li>
+        <li><strong>Right to Deletion:</strong> Instantly wipe all conversations and media via in-app options.</li>
+        <li><strong>Opt-Out of Personalized Ads:</strong> You can opt-out of personalized advertising through your Android device settings (<em>Settings &gt; Google &gt; Ads &gt; Delete advertising ID or Opt out of Ads Personalization</em>).</li>
+    </ul>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>We may update our Privacy Policy from time to time to reflect changes in legal requirements or app features. Any changes will be posted on this page with an updated "Last Updated" date.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact us at:</p>
+    <div class="highlight-box">
+        <strong>Apna Dost AI Support Team</strong><br>
+        <strong>Email:</strong> <a href="mailto:sam.kandal12@gmail.com">sam.kandal12@gmail.com</a><br>
+        <strong>Application ID:</strong> <code>com.aistudio.apnadost.vxykqa</code>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Apna Dost AI. All rights reserved.</p>
+    </footer>
+</div>
+
+</body>
+</html>
